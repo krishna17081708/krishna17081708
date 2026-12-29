@@ -95,7 +95,14 @@ transactions, and financial data consistency.
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=krishna17081708&show_icons=true&hide_border=true)
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=krishna17081708&theme=github_dark" alt="GitHub stats" height="180" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=krishna17081708&theme=github_dark" alt="Top languages" height="180" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=krishna17081708&theme=github-compact&hide_border=true" alt="Contribution graph" />
+</p>
 
 ---
 
@@ -104,6 +111,6 @@ transactions, and financial data consistency.
 I'm always interested in connecting with developers, learning new technologies, collaborating on projects, and
 discussing software engineering.
 
-[LinkedIn](<[your LinkedIn profile URL](https://www.linkedin.com/in/krishna-negi-3b3bb8379)>)
+[LinkedIn](<https://www.linkedin.com/in/krishna-negi-3b3bb8379>)
 
 ⭐ *Learning, building, breaking things, and becoming a better engineer every day.*
